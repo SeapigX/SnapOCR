@@ -10,6 +10,7 @@ for name in ["LICENSE", "THIRD_PARTY.md"]:
     shutil.copy2(name, out)
 licenses = out / "licenses"
 licenses.mkdir(exist_ok=True)
+shutil.copytree("licenses", licenses, dirs_exist_ok=True)
 for dist in md.distributions():
     for f in dist.files or []:
         if (

@@ -6,6 +6,12 @@
 
 ## 快速开始
 
+**[下载 Windows 11 x64 免安装包](https://github.com/SeapigX/SnapOCR/releases/download/v0.1/SnapOCR-v0.1-windows-x64.zip)** · [发布说明与 SHA-256 校验文件](https://github.com/SeapigX/SnapOCR/releases/tag/v0.1)
+
+退出已运行的旧版本，完整解压 ZIP 到固定目录，双击目录中的 `SnapOCR.exe`。保留同目录下的 `_internal` 文件夹。免安装包包含 Python 运行时和 OCR 模型，无需另装 Python。程序未签名。右键任务栏通知区域中的蓝色 T 图标即可打开设置。
+
+### 从源码运行
+
 准备 Windows 11 x64 和 [uv](https://docs.astral.sh/uv/getting-started/installation/)。下载源码并解压，或使用下面的命令。
 
 ```powershell
@@ -49,7 +55,7 @@ cd SnapOCR
 
 ## 构建并安装 Windows 版
 
-仓库发布源代码。要在本地创建可独立运行的 EXE，先退出托盘中的旧版，然后运行以下命令。
+要在本地创建可独立运行的 EXE，先退出托盘中的旧版，然后运行以下命令。
 
 ```powershell
 .\build.cmd
