@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.lnk
+.ruff_cache/
+.buildenv/
+build/
+dist/
+*.log
+*.tmp
+*.zip
+*.py[cod]
+*.dmp
+.env*
+.vscode/
+.idea/
